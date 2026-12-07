@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.55.1](https://github.com/googleapis/librarian/compare/v0.55.0...v0.55.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **sidekick/swift:** route oneofs and wrappers ([#8020](https://github.com/googleapis/librarian/issues/8020)) ([40f1a95](https://github.com/googleapis/librarian/commit/40f1a95bd680918c3e18279636fdd748848ad1bc))
+* **sidekick/swift:** tighten conversion imports ([#8019](https://github.com/googleapis/librarian/issues/8019)) ([0fedd5d](https://github.com/googleapis/librarian/commit/0fedd5d8d33cfbbd4dc04f077aece9d73120579f))
+
 ## [0.55.0](https://github.com/googleapis/librarian/compare/v0.54.0...v0.55.0) (2026-12-04)
 
 
